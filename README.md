@@ -8,6 +8,6 @@ AeroDet: Lightweight Multi-Range Context and Global Spatial Refinement for Dense
 
 # AeroDet
 
-#**AeroDet: Lightweight Multi-Range Context and Global Spatial Refinement for Dense Aerial Object Detection**
+# **AeroDet: Lightweight Multi-Range Context and Global Spatial Refinement for Dense Aerial Object Detection**
 
 > **Repository status:** Code release is planned upon publication.
