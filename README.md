@@ -1,5 +1,5 @@
 # AeroDet
-AeroDet: Lightweight Multi-Range Context and Global Spatial Refinement for Dense Aerial Object Detection
+
 <p align="center">
   <img src="aerodet_repository_banner.gif"
        alt="AeroDet Repository Banner"
