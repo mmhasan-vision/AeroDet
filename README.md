@@ -2,7 +2,7 @@
 # AeroDet
 
 <p align="center">
-  <img src="aerodet_repository_banner.gif" width="100%">
+  <img src="AeroDet.gif" alt="AeroDet Official Repository Banner" width="100%">
 </p>
 
 # AeroDet: Lightweight Multi-Range Context and Global Spatial Refinement for Dense Aerial Object Detection
